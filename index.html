@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Course Registration System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <p class="tag">Student Registration Portal</p>
+        <h1>Student Course Registration System</h1>
+        <p class="subtitle">Register for your preferred course using this online system.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <form id="registrationForm">
+        <div class="grid">
+          <div class="field">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="field">
+            <label for="studentId">Student ID</label>
+            <input type="text" id="studentId" placeholder="Example: 900211891" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="name@example.com" required />
+          </div>
+
+          <div class="field">
+            <label for="course">Course</label>
+            <select id="course" required>
+              <option value="">Select a course</option>
+              <option>CS101 - Introduction to Programming</option>
+              <option>WEB201 - Web Development</option>
+              <option>DB301 - Database Systems</option>
+              <option>AI401 - Artificial Intelligence</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Academic Level</label>
+          <div class="options">
+            <label><input type="radio" name="level" value="Freshman" required /> Freshman</label>
+            <label><input type="radio" name="level" value="Sophomore" /> Sophomore</label>
+            <label><input type="radio" name="level" value="Junior" /> Junior</label>
+            <label><input type="radio" name="level" value="Senior" /> Senior</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Study Mode</label>
+          <div class="options">
+            <label><input type="radio" name="studyMode" value="On Campus" required /> On Campus</label>
+            <label><input type="radio" name="studyMode" value="Online" /> Online</label>
+            <label><input type="radio" name="studyMode" value="Hybrid" /> Hybrid</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Areas of Interest</label>
+          <div class="options">
+            <label><input type="checkbox" name="interests" value="Frontend" /> Frontend</label>
+            <label><input type="checkbox" name="interests" value="Backend" /> Backend</label>
+            <label><input type="checkbox" name="interests" value="Database" /> Database</label>
+            <label><input type="checkbox" name="interests" value="UI/UX" /> UI/UX</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="notes">Additional Notes</label>
+          <textarea id="notes" rows="4" placeholder="Any extra information..."></textarea>
+        </div>
+
+        <button type="submit">Submit Registration</button>
+        <p id="message"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Submitted Registrations</h2>
+      <div id="registrationsList" class="registrations"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
